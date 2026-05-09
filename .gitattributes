@@ -1,0 +1,2 @@
+
+# Remove LFS for images - they're small enough for regular git
